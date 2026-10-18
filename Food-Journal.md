@@ -1,5 +1,3 @@
-# Food Journal
-
 **Recipe:** Book + Bread (shapeless)
 
 Right-click the Food Journal to open it. It lists the last **12 different foods** you have eaten, newest first, with the

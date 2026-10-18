@@ -1,5 +1,3 @@
-# Cheese Vat
-
 Cheese is made from milk in a cauldron.
 
 1. Place an **empty cauldron**.

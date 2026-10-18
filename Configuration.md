@@ -1,5 +1,3 @@
-# Configuration
-
 Food depreciation ([[Diminishing Returns]] and [[Food Spoilage]]) can be controlled two ways.
 
 ## Game rules (per world)

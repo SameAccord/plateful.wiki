@@ -1,5 +1,3 @@
-# Food Spoilage
-
 *On by default. Can be turned off or tuned per world, see [[Configuration]].*
 
 Food that players carry slowly goes off. The first time a food is in your inventory, it is dated with the current

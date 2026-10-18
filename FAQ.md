@@ -1,5 +1,3 @@
-# FAQ
-
 **Does Plateful work on servers?**
 Yes. Install it on the server and on every player's game.
 

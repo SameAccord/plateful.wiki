@@ -1,5 +1,3 @@
-# Diminishing Returns
-
 *On by default. Can be turned off or tuned per world, see [[Configuration]].*
 
 Eating the same food again and again restores less. Plateful remembers your last **6 meals**. Each time a food already

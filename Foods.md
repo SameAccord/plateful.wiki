@@ -1,5 +1,3 @@
-# Foods
-
 Every recipe except the Chocolate Cake is **shapeless**: put the ingredients anywhere in the crafting grid.
 Recipes appear in your recipe book once you pick up one of their ingredients.
 

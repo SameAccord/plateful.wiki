@@ -1,5 +1,3 @@
-# Crops
-
 Plateful adds three crops. Each one is planted from its own seeds.
 
 ## Finding seeds
