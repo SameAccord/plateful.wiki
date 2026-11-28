@@ -10,7 +10,14 @@
 **Food depreciation**
 - [[Diminishing Returns]]
 - [[Food Spoilage]]
-- [[Configuration]]
 
-**Help**
+**Optional features**
+- [[Apple Trees]]
+- [[Tiered Apples]]
+- [[Thirst]]
+- [[Irrigation]]
+- [[Crop Mutations]]
+
+**Settings and help**
+- [[Configuration]]
 - [[FAQ]]

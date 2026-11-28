@@ -24,3 +24,9 @@ Rice is a paddy crop and only grows in water.
   the water to do this; if the space is blocked, it stops growing until you clear it.
 - Only the **bottom block** can be broken. Breaking it removes the whole plant.
 - A fully grown plant drops one **Rice** plus up to three more **Rice Seeds** (more with Fortune).
+
+## Growing faster
+
+- A [[Sprinkler|Irrigation]] next to water keeps farmland wet and makes crops around it grow about twice as fast.
+- [[Crop Mutations]] let every crop (including rice, lettuce and tomatoes) gain Growth, Yield and the ability to grow
+  without light.
